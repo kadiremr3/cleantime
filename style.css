@@ -1,6 +1,6 @@
 /* Clean Time website. As in the app, the photo lights the room and everything in front of it has no color; the yellow stays in the logo. Follows the system light/dark setting. */
 @font-face {
-  font-family: "Outfit"; src: url("outfit.ttf") format("truetype");
+  font-family: "Outfit"; src: url("outfit.ttf?v=fc728727") format("truetype");
   font-weight: 100 900; font-display: swap;
 }
 /* The light at the top: its glow, the color around it and the dark below. Registered as colors, so they flow from one photo to the next. */
