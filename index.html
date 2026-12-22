@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Clean Time: Photo Cleaner for iPhone</title>
-  <meta name="description" content="Clean Time plays your camera roll like a slideshow. Tap only what has to go; everything else stays. No swiping, no account, no tracking.">
+  <meta name="description" content="Clean Time plays your camera roll like a slideshow. Just watch and tap what has to go; everything else stays. No account, no tracking.">
   <link rel="icon" href="icon.png?v=b9ad338a">
   <link rel="apple-touch-icon" href="icon.png?v=b9ad338a">
-  <link rel="stylesheet" href="style.css?v=1897362a">
+  <link rel="stylesheet" href="style.css?v=8272ff5f">
 </head>
-<body>
+<body data-light="sunset">
 <!-- The photo in the player lights this whole room, as in the app. -->
-<div class="hero" data-light="sunset">
+<div class="hero">
   <header class="topbar">
     <a class="brand" href="index.html"><img src="icon.png?v=b9ad338a" alt="">Clean Time</a>
     <nav>
@@ -19,40 +19,49 @@
       <a href="support.html">Support</a>
     </nav>
   </header>
-  <div class="pitch">
-    <h1>Stop swiping.<br>Just watch.</h1>
-    <p>Your camera roll plays like a slideshow. Tap what has to go. Everything you don't tap stays.</p>
-    <!-- Swap for Apple's official "Download on the App Store" badge and the app's link once it is live. -->
-    <span class="store-pill">Coming soon to the App Store</span>
+  <div class="stage">
+    <div class="pitch">
+      <h1>Just watch.<br>Tap to delete.</h1>
+      <p>Your camera roll plays like a slideshow. Everything you don't tap stays, and nothing is deleted until you confirm.</p>
+      <!-- Swap for Apple's official "Download on the App Store" badge and the app's link once it is live. -->
+      <span class="store-pill">Coming soon to the App Store</span>
+    </div>
+    <!-- A small working copy of the player: photos run by themselves, a tap marks one. -->
+    <div class="player" role="group" aria-label="Demo of the player">
+      <div class="counts" aria-hidden="true"><b><span class="left">434</span> left</b><span class="bin"><svg viewBox="0 0 24 24"><path d="M9 3h6l1 2h4v2H4V5h4zM6 9h12l-1 12H7z"/></svg><span class="marks">0</span> Review</span></div>
+      <button class="film" type="button" aria-label="Photos play by themselves. Tap to mark one for deletion.">
+        <span class="photo" data-light="sunset"><img src="photo-run.webp?v=85fe8222" alt=""></span>
+        <span class="photo" data-light="dawn"><img src="photo-mountain.webp?v=4e6086e8" alt=""></span>
+        <span class="photo" data-light="coffee"><img src="photo-receipt.webp?v=2b5c9e8b" alt=""></span>
+        <span class="photo" data-light="sea"><img src="photo-ocean.webp?v=7e80cc6c" alt=""></span>
+        <span class="hint">Go on, tap a photo</span>
+      </button>
+      <div class="controls">
+        <button type="button" data-does="undo"><svg viewBox="0 0 24 24"><path d="M9.5 4 11 5.5 7.6 9H14a6 6 0 0 1 0 12h-4v-2h4a4 4 0 0 0 0-8H7.6L11 14.5 9.5 16l-6-6z"/></svg>Undo</button>
+        <button type="button" data-does="unsure"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 13.5h2.400v2.400h-2.400zM8 9.700a4 4 0 1 1 6.900 2.700c-1 1-1.700 1.200-1.700 2.100h-2.400c0-2.200 1.200-2.700 2.200-3.700a1.700 1.700 0 1 0-2.700-1.100z"/></svg>Not Sure</button>
+        <button type="button" data-does="pause"><svg viewBox="0 0 24 24"><path class="bars" d="M6 4h4v16H6zm8 0h4v16h-4z"/><path class="arrow" d="M7 4v16l13-8z"/></svg><span>Pause</span></button>
+      </div>
+    </div>
   </div>
-  <!-- A small working copy of the player: photos run by themselves, a tap marks one. -->
-  <button class="player" type="button" aria-label="Demo: photos play by themselves. Tap to mark one for deletion.">
-    <span class="counts" aria-hidden="true"><b><span class="left">434</span> left</b><span class="bin"><span class="marks">0</span> Review</span></span>
-    <span class="photo" data-light="sunset"><img src="photo-run.webp?v=85fe8222" alt=""></span>
-    <span class="photo" data-light="dawn"><img src="photo-mountain.webp?v=4e6086e8" alt=""></span>
-    <span class="photo" data-light="coffee"><img src="photo-receipt.webp?v=2b5c9e8b" alt=""></span>
-    <span class="photo" data-light="sea"><img src="photo-ocean.webp?v=7e80cc6c" alt=""></span>
-    <span class="hint">Go on, tap a photo</span>
-  </button>
 </div>
 
 <main>
   <section class="step">
-    <img src="player.webp?v=a844d250" alt="A photo playing in Clean Time, with Undo, Not Sure and Pause below it" loading="lazy">
+    <img src="player.webp?v=a844d250" width="600" height="1279" alt="A photo playing in Clean Time, with Undo, Not Sure and Pause below it" loading="lazy">
     <div>
       <h2>Photos play on their own</h2>
       <p>Pick a pace and sit back. Each photo stays for a few seconds, then the next one comes. Pause whenever you like.</p>
     </div>
   </section>
   <section class="step">
-    <img src="player-delete.webp?v=45fabc18" alt="A photo marked for deletion after one tap" loading="lazy">
+    <img src="player-delete.webp?v=45fabc18" width="600" height="1279" alt="A photo marked for deletion after one tap" loading="lazy">
     <div>
       <h2>One tap marks it</h2>
       <p>Blurry shot, duplicate, old receipt? Tap it. Not sure yet? Set it aside and decide later. Do nothing and the photo stays.</p>
     </div>
   </section>
   <section class="step">
-    <img src="review.webp?v=470f8e6b" alt="The review screen with the marked photos" loading="lazy">
+    <img src="review.webp?v=5fb9b6a9" width="600" height="1279" alt="The review screen with the marked photos" loading="lazy">
     <div>
       <h2>Nothing leaves without you</h2>
       <p>Marked photos wait in Review. iOS asks before anything is deleted, and Recently Deleted keeps it for 30 days.</p>
@@ -71,12 +80,12 @@
     <table>
       <thead><tr><td></td><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Photos per cleanup</th><td>50</td><td>No limit</td></tr>
+        <tr><th scope="row">Photos you can mark per cleanup</th><td>50</td><td>No limit</td></tr>
         <tr><th scope="row">Time per photo</th><td>4, 6 or 8 seconds</td><td>1 to 15 seconds</td></tr>
-        <tr><th scope="row">Similar and blurry shots</th><td>Yes</td><td>Yes</td></tr>
-        <tr><th scope="row">Clean by date</th><td>No</td><td>Yes</td></tr>
-        <tr><th scope="row">Tap what you keep instead</th><td>No</td><td>Yes</td></tr>
-        <tr><th scope="row">Price</th><td>Nothing</td><td>Once for life, or by the month or week</td></tr>
+        <tr><th scope="row">Finds similar and blurry shots</th><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">Clean by Date: play only the days you choose</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Reverse Mode: tap only what you keep</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Price</th><td>Free</td><td>Weekly, monthly, or once for life</td></tr>
       </tbody>
     </table>
   </section>
@@ -89,15 +98,15 @@
     </details>
     <details>
       <summary>What if I delete a photo by mistake?</summary>
-      <p>In the Photos app, open Utilities › Recently Deleted (from iOS 26 on it is in the Collections tab). iOS keeps deleted photos there for 30 days.</p>
+      <p>iOS keeps deleted photos for 30 days. In the Photos app, open Recently Deleted and recover it: under Collections › Utilities from iOS 26 on, under Utilities on iOS 18.</p>
     </details>
     <details>
       <summary>Is Clean Time free?</summary>
-      <p>Yes, up to 50 photos per cleanup. Clean Time Pro removes the limit and adds any speed, Clean by Date and Reverse mode. Pay once for Lifetime, or go weekly or monthly.</p>
+      <p>Yes. A free cleanup holds up to 50 marked photos; review them and you can start the next one. Clean Time Pro removes that limit and adds any speed from 1 to 15 seconds, Clean by Date and Reverse Mode. Pay once for Lifetime, or go weekly or monthly.</p>
     </details>
     <details>
       <summary>Which devices does it run on?</summary>
-      <p>iPhone with iOS 18 or later, in 34 languages.</p>
+      <p>On iPhone with iOS 18 or later. The app speaks 34 languages.</p>
     </details>
     <p>More answers on the <a href="support.html">Support</a> page.</p>
   </section>
@@ -115,7 +124,6 @@
 <script>
   // The demo player: the photos run by as a film, each throws its light into the room and has its
   // time running around it. A marked one turns everything red, waits a moment, then leaves.
-  const hero = document.querySelector(".hero");
   const player = document.querySelector(".player");
   const photos = [...player.querySelectorAll(".photo")];
   const outline = '<path pathLength="1" d="M120.5 0h88a32.5 32.5 0 0 1 32.5 32.5v348a32.5 32.5 0 0 1-32.5 32.5h-176a32.5 32.5 0 0 1-32.5-32.5v-348a32.5 32.5 0 0 1 32.5-32.5z"/>';
@@ -130,27 +138,61 @@
 
   function next() {
     const gone = photos[(current + 3) % 4];
-    marks += photos[current].classList.contains("marked");
+    marks += "mark" in photos[current].dataset;
     current = (current + 1) % 4;
     place(gone, -2, false);
-    setTimeout(() => { gone.classList.remove("marked"); place(gone, 2, true); }, 600);
+    setTimeout(() => {
+      if (gone.style.getPropertyValue("--at") !== "-2") return; // Undo has called it back.
+      delete gone.dataset.mark;
+      place(gone, 2, true);
+    }, 600);
     for (const at of [-1, 0, 1]) place(photos[(current + at + 4) % 4], at, false);
     left = left > 1 ? left - 1 : 434;
     show();
   }
 
-  function show() {
-    player.querySelector(".left").textContent = left;
-    const marked = photos[current].classList.contains("marked");
-    player.querySelector(".marks").textContent = marks + marked;
-    hero.dataset.light = marked ? "red" : photos[current].dataset.light;
+  function back() {
+    const coming = photos[(current + 2) % 4];
+    place(coming, -2, true);
+    coming.offsetWidth; // Lets it start from the left edge.
+    current = (current + 3) % 4;
+    for (const at of [-1, 0, 1, 2]) place(photos[(current + at + 4) % 4], at, false);
+    if ("mark" in photos[current].dataset) { marks -= 1; delete photos[current].dataset.mark; }
+    left += 1;
+    show();
   }
 
-  player.addEventListener("click", () => {
-    player.classList.add("tried");
-    photos[current].classList.toggle("marked");
+  function mark(as) {
+    const { dataset } = photos[current];
+    if (dataset.mark === as) delete dataset.mark; else dataset.mark = as;
     show();
+  }
+
+  function pause(on) {
+    player.classList.toggle("paused", on);
+    player.querySelector("[data-does=pause] span").textContent = on ? "Resume" : "Pause";
+  }
+
+  function show() {
+    const { mark, light } = photos[current].dataset;
+    player.querySelector(".left").textContent = left;
+    player.querySelector(".marks").textContent = marks + (mark ? 1 : 0);
+    document.body.dataset.light = mark === "delete" ? "red" : light;
+  }
+
+  player.addEventListener("click", (event) => {
+    const does = event.target.closest("button")?.dataset.does;
+    const resumes = player.classList.contains("paused");
+    pause(does === "pause" && !resumes);
+    const { mark: marked } = photos[current].dataset;
+    if (does === "undo") marked ? mark(marked) : back();
+    if (does === "unsure") mark("unsure");
+    if (event.target.closest(".film")) { player.classList.add("tried"); mark("delete"); }
   });
+
+  // Out of sight the film waits, and the page takes back its own color for the browser's bars.
+  new IntersectionObserver((seen) => document.body.classList.toggle("below", !seen.at(-1).isIntersecting))
+    .observe(document.querySelector(".hero"));
 
   // The line around the photo is the clock: when it closes, the film moves on.
   player.addEventListener("animationend", next);
