@@ -7,109 +7,89 @@
   <meta name="description" content="Clean Time plays your camera roll like a slideshow. Tap only what has to go; everything else stays. No swiping, no account, no tracking.">
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="topbar">
-  <div class="inner">
+<!-- The photo in the player lights this whole room, as in the app. -->
+<div class="hero" data-light="sunset">
+  <header class="topbar">
     <a class="brand" href="index.html"><img src="icon.png" alt="">Clean Time</a>
     <nav>
-      <a class="optional" href="#features">Features</a>
-      <a class="optional" href="#how">How It Works</a>
-      <a href="#faq">FAQ</a>
+      <a href="index.html#faq">Questions</a>
       <a href="support.html">Support</a>
     </nav>
+  </header>
+  <div class="pitch">
+    <h1>Stop swiping.<br>Just watch.</h1>
+    <p>Your camera roll plays like a slideshow. Tap what has to go. Everything you don't tap stays.</p>
+    <!-- Swap for Apple's official "Download on the App Store" badge and the app's link once it is live. -->
+    <span class="store-pill">Coming soon to the App Store</span>
   </div>
-</header>
-
-<div class="hero">
-  <img class="icon" src="icon.png" alt="Clean Time app icon">
-  <h1>Stop swiping.<br>Just watch.</h1>
-  <p>Clean Time plays your camera roll like a slideshow. Tap what has to go. Everything you don't tap stays.</p>
-  <!-- Swap for Apple's official "Download on the App Store" badge and the app's link once it is live. -->
-  <span class="store-pill">Coming soon to the App Store</span>
-  <div class="phones">
-    <img src="app-player.webp" alt="Photos playing on their own in Clean Time">
-    <img src="app-delete.webp" alt="A photo marked for deletion with one tap">
-    <img src="app-summary.webp" alt="Storage reclaimed after a cleanup">
-  </div>
+  <!-- A small working copy of the player: photos run by themselves, a tap marks one. -->
+  <button class="player" type="button" aria-label="Demo: photos play by themselves. Tap to mark one for deletion.">
+    <span class="counts" aria-hidden="true"><b><span class="left">434</span> left</b><span class="bin"><span class="marks">0</span> Review</span></span>
+    <span class="photo" data-light="sunset"><img src="photo-run.webp" alt=""></span>
+    <span class="photo" data-light="dawn"><img src="photo-mountain.webp" alt=""></span>
+    <span class="photo" data-light="coffee"><img src="photo-receipt.webp" alt=""></span>
+    <span class="photo" data-light="sea"><img src="photo-ocean.webp" alt=""></span>
+    <span class="hint">Go on, tap a photo</span>
+  </button>
 </div>
 
-<section id="features">
-  <h2>Cleaning photos, without the chore</h2>
-  <p class="lead">Thousands of photos, one at a time, swipe after swipe? Not anymore.</p>
-  <div class="grid three">
-    <div class="tile"><div class="emoji">▶️</div><h3>Hands-free</h3><p>Photos move on by themselves at the pace you choose.</p></div>
-    <div class="tile"><div class="emoji">👆</div><h3>One tap to delete</h3><p>See something you don't need? Tap it. Do nothing and the photo stays.</p></div>
-    <div class="tile"><div class="emoji">🔍</div><h3>Smart hints</h3><p>Spots near-duplicates and blurry shots, right on your iPhone.</p></div>
-    <div class="tile"><div class="emoji">🛟</div><h3>Nothing leaves without you</h3><p>Marked photos wait in Review, iOS asks before deleting, and Recently Deleted keeps them for 30 days.</p></div>
-    <div class="tile"><div class="emoji">📅</div><h3>Start anywhere</h3><p>Pick any range of photos, or (Pro) any range of dates.</p></div>
-    <div class="tile"><div class="emoji">🔒</div><h3>Private by design</h3><p>No account, no tracking, no data collected. Your photos never leave your iPhone.</p></div>
-  </div>
-</section>
-
-<section id="how">
-  <h2>How it works</h2>
-  <p class="lead">Three steps, a few minutes.</p>
-  <div class="grid">
-    <div class="tile"><span class="step-number">1</span><h3>Press play</h3><p>Choose a speed and where to start. Your photos begin to play.</p></div>
-    <div class="tile"><span class="step-number">2</span><h3>Tap what has to go</h3><p>Not sure? Set it aside and decide later. Made a mistake? Undo.</p></div>
-    <div class="tile"><span class="step-number">3</span><h3>Review and delete</h3><p>Check your picks, then delete them together. iOS asks you to confirm.</p></div>
-  </div>
-</section>
-
-<section id="screens">
-  <h2>A look inside</h2>
-  <p class="lead">Works in light and dark mode, in 34 languages.</p>
-  <div class="gallery">
-    <img src="player.webp" alt="Photos playing on their own" loading="lazy">
-    <img src="player-delete.webp" alt="Tap to mark a photo for deletion" loading="lazy">
-    <img src="home.webp" alt="Home screen with the speed setting" loading="lazy">
-    <img src="date-range.webp" alt="Clean by date" loading="lazy">
-    <img src="review.webp" alt="Review before deleting" loading="lazy">
-    <img src="summary.webp" alt="Storage reclaimed" loading="lazy">
-  </div>
-</section>
-
-<section id="pricing">
-  <h2>Free to start</h2>
-  <p class="lead">Clean up to 50 photos per cleanup for free. Pro removes the limit.</p>
-  <div class="plans">
-    <div class="tile">
-      <h3>Free</h3>
-      <p class="price">No cost</p>
-      <ul>
-        <li>Up to 50 photos per cleanup</li>
-        <li>Fast, Medium or Slow (4, 6 or 8 seconds)</li>
-        <li>Smart hints and Review</li>
-      </ul>
+<main>
+  <section class="step">
+    <img src="player.webp" alt="A photo playing in Clean Time, with Undo, Not Sure and Pause below it" loading="lazy">
+    <div>
+      <h2>Photos play on their own</h2>
+      <p>Pick a pace and sit back. Each photo stays for a few seconds, then the next one comes. Pause whenever you like.</p>
     </div>
-    <div class="tile">
-      <h3>Clean Time Pro</h3>
-      <p class="price">Lifetime, monthly or weekly</p>
-      <ul>
-        <li>No photo limit</li>
-        <li>Any speed from 1 to 15 seconds</li>
-        <li>Clean by Date</li>
-        <li>Reverse mode: tap only the photos you keep</li>
-      </ul>
+  </section>
+  <section class="step">
+    <img src="player-delete.webp" alt="A photo marked for deletion after one tap" loading="lazy">
+    <div>
+      <h2>One tap marks it</h2>
+      <p>Blurry shot, duplicate, old receipt? Tap it. Not sure yet? Set it aside and decide later. Do nothing and the photo stays.</p>
     </div>
-  </div>
-</section>
+  </section>
+  <section class="step">
+    <img src="review.webp" alt="The review screen with the marked photos" loading="lazy">
+    <div>
+      <h2>Nothing leaves without you</h2>
+      <p>Marked photos wait in Review. iOS asks before anything is deleted, and Recently Deleted keeps it for 30 days.</p>
+    </div>
+  </section>
 
-<section id="faq">
-  <h2>Questions</h2>
-  <p class="lead">More answers on the <a href="support.html">Support</a> page.</p>
-  <div class="faq">
+  <section>
+    <div class="promise">
+      <h2>No account. No tracking.<br>Your photos stay on your iPhone.</h2>
+      <svg class="logo" viewBox="0 0 1024 1024" aria-hidden="true"><path fill="#fff" d="M284.52 173.50L585.79 109.46C656.80 94.36 702.99 131.78 712.41 197.25C726.54 295.46 626.72 354.91 579.59 418.91C567.27 435.02 557.89 443.77 540.67 447.42L463.20 463.89C445.99 467.55 433.86 463.38 416.05 453.67C346.97 414.38 231.60 400.66 204.56 305.20C186.53 241.56 213.51 188.59 284.52 173.50ZM352.99 305.14C327.16 310.63 326.20 337.82 348.77 348.77L461.15 401.35C481.11 410.60 502.63 406.03 517.10 389.46L598.39 295.71C614.56 276.53 602.61 252.08 576.79 257.57L352.99 305.14Z"/><path fill="#FFC928" d="M467.00 492.32L548.77 474.94C564.22 471.66 579.41 481.52 582.69 496.97C585.98 512.42 576.11 527.61 560.66 530.89L478.89 548.27C463.44 551.56 448.25 541.70 444.97 526.24C441.68 510.79 451.55 495.61 467.00 492.32ZM471.92 578.99L579.52 556.12C617.32 649.30 800.96 635.01 851.75 768.16C864.60 807.41 851.65 831.15 812.91 839.39L716.08 859.97L662.95 747.56C660.67 736.86 650.16 730.04 639.46 732.31C628.77 734.58 621.94 745.10 624.21 755.79L677.34 868.20L509.49 903.88L512.31 779.58C510.04 768.88 499.52 762.06 488.83 764.33C478.13 766.60 471.30 777.12 473.58 787.81L470.76 912.11L373.92 932.70C335.19 940.93 313.70 924.51 309.47 883.42C301.71 741.12 475.29 679.49 471.92 578.99Z"/></svg>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Free to start</h2>
+    <table>
+      <thead><tr><td></td><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Photos per cleanup</th><td>50</td><td>No limit</td></tr>
+        <tr><th scope="row">Time per photo</th><td>4, 6 or 8 seconds</td><td>1 to 15 seconds</td></tr>
+        <tr><th scope="row">Similar and blurry shots</th><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">Clean by date</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Tap what you keep instead</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Price</th><td>Nothing</td><td>Once for life, or by the month or week</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="faq">
+    <h2>Questions</h2>
     <details>
       <summary>Are my photos uploaded anywhere?</summary>
       <p>No. Clean Time works entirely on your iPhone. There is no account, no server and no tracking. See the <a href="privacy.html">Privacy Policy</a>.</p>
     </details>
     <details>
       <summary>What if I delete a photo by mistake?</summary>
-      <p>Open the Photos app › Albums › Recently Deleted. iOS keeps deleted photos there for 30 days.</p>
+      <p>In the Photos app, open Utilities › Recently Deleted (from iOS 26 on it is in the Collections tab). iOS keeps deleted photos there for 30 days.</p>
     </details>
     <details>
       <summary>Is Clean Time free?</summary>
@@ -117,10 +97,11 @@
     </details>
     <details>
       <summary>Which devices does it run on?</summary>
-      <p>iPhone with iOS 18 or later.</p>
+      <p>iPhone with iOS 18 or later, in 34 languages.</p>
     </details>
-  </div>
-</section>
+    <p>More answers on the <a href="support.html">Support</a> page.</p>
+  </section>
+</main>
 
 <footer class="site">
   <span>© 2026 Clean Time</span>
@@ -130,5 +111,53 @@
     <a href="terms.html">Terms of Use</a>
   </nav>
 </footer>
+
+<script>
+  // The demo player: the photos run by as a film, each throws its light into the room and has its
+  // time running around it. A marked one turns everything red, waits a moment, then leaves.
+  const hero = document.querySelector(".hero");
+  const player = document.querySelector(".player");
+  const photos = [...player.querySelectorAll(".photo")];
+  const outline = '<path pathLength="1" d="M120.5 0h88a32.5 32.5 0 0 1 32.5 32.5v348a32.5 32.5 0 0 1-32.5 32.5h-176a32.5 32.5 0 0 1-32.5-32.5v-348a32.5 32.5 0 0 1 32.5-32.5z"/>';
+  let current = 0, left = 434, marks = 0;
+
+  // Where a photo stands: 0 in the middle, 1 and 2 to come, -1 the last one.
+  function place(photo, at, jumps) {
+    photo.classList.toggle("jumps", jumps);
+    photo.classList.toggle("now", at === 0);
+    photo.style.setProperty("--at", at);
+  }
+
+  function next() {
+    const gone = photos[(current + 3) % 4];
+    marks += photos[current].classList.contains("marked");
+    current = (current + 1) % 4;
+    place(gone, -2, false);
+    setTimeout(() => { gone.classList.remove("marked"); place(gone, 2, true); }, 600);
+    for (const at of [-1, 0, 1]) place(photos[(current + at + 4) % 4], at, false);
+    left = left > 1 ? left - 1 : 434;
+    show();
+  }
+
+  function show() {
+    player.querySelector(".left").textContent = left;
+    const marked = photos[current].classList.contains("marked");
+    player.querySelector(".marks").textContent = marks + marked;
+    hero.dataset.light = marked ? "red" : photos[current].dataset.light;
+  }
+
+  player.addEventListener("click", () => {
+    player.classList.add("tried");
+    photos[current].classList.toggle("marked");
+    show();
+  });
+
+  // The line around the photo is the clock: when it closes, the film moves on.
+  player.addEventListener("animationend", next);
+  photos.forEach((photo, index) => {
+    photo.insertAdjacentHTML("beforeend", `<svg class="ring" viewBox="-1.5 -1.5 244 416">${outline}${outline}</svg>`);
+    place(photo, index === 3 ? -1 : index, true);
+  });
+</script>
 </body>
 </html>
