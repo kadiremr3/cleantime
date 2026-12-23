@@ -145,4 +145,6 @@ footer.site a:hover { text-decoration: underline; }
   th, td { padding-right: 10px; font-size: 16px; }
   footer.site nav { margin-left: 0; }
 }
+/* The narrowest screens, such as an iPhone with Display Zoom */
+@media (max-width: 370px) { .brand { font-size: 0; } .stage { zoom: 0.86; padding-inline: 28px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .photo { transition: none; } }
